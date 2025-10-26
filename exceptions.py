@@ -1,0 +1,2 @@
+class AbortMainLoop(Exception):
+    pass
